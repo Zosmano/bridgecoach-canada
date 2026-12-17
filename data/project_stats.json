@@ -1,0 +1,279 @@
+{
+  "generated": "2026-12-16",
+  "first_commit": "2026-11-26",
+  "last_commit": "2026-12-16",
+  "commits": 355,
+  "weeks": [
+    {
+      "week": "2026-11-23",
+      "commits": 55
+    },
+    {
+      "week": "2026-11-30",
+      "commits": 113
+    },
+    {
+      "week": "2026-12-07",
+      "commits": 157
+    },
+    {
+      "week": "2026-12-14",
+      "commits": 30
+    }
+  ],
+  "days": [
+    {
+      "day": "2026-11-26",
+      "commits": 1
+    },
+    {
+      "day": "2026-11-27",
+      "commits": 0
+    },
+    {
+      "day": "2026-11-28",
+      "commits": 1
+    },
+    {
+      "day": "2026-11-29",
+      "commits": 53
+    },
+    {
+      "day": "2026-11-30",
+      "commits": 30
+    },
+    {
+      "day": "2026-12-01",
+      "commits": 27
+    },
+    {
+      "day": "2026-12-02",
+      "commits": 8
+    },
+    {
+      "day": "2026-12-03",
+      "commits": 7
+    },
+    {
+      "day": "2026-12-04",
+      "commits": 7
+    },
+    {
+      "day": "2026-12-05",
+      "commits": 11
+    },
+    {
+      "day": "2026-12-06",
+      "commits": 23
+    },
+    {
+      "day": "2026-12-07",
+      "commits": 35
+    },
+    {
+      "day": "2026-12-08",
+      "commits": 33
+    },
+    {
+      "day": "2026-12-09",
+      "commits": 29
+    },
+    {
+      "day": "2026-12-10",
+      "commits": 9
+    },
+    {
+      "day": "2026-12-11",
+      "commits": 13
+    },
+    {
+      "day": "2026-12-12",
+      "commits": 4
+    },
+    {
+      "day": "2026-12-13",
+      "commits": 34
+    },
+    {
+      "day": "2026-12-14",
+      "commits": 11
+    },
+    {
+      "day": "2026-12-15",
+      "commits": 12
+    },
+    {
+      "day": "2026-12-16",
+      "commits": 7
+    }
+  ],
+  "areas": {
+    "Pages (routes)": {
+      "files": 66,
+      "lines": 7893
+    },
+    "Interface components": {
+      "files": 89,
+      "lines": 9150
+    },
+    "Logic and AI prompts": {
+      "files": 91,
+      "lines": 10067
+    },
+    "Automated tests": {
+      "files": 72,
+      "lines": 3550
+    },
+    "Database migrations": {
+      "files": 11,
+      "lines": 211
+    }
+  },
+  "pages": {
+    "total": 48,
+    "signed_in": 10,
+    "api": 8
+  },
+  "bilingual_strings": 2018,
+  "test_cases_in_files": 342,
+  "test_run": {
+    "total": 373,
+    "passed": 363
+  },
+  "migrations": 11,
+  "prices": [
+    {
+      "id": "plan_plus",
+      "kind": "plan",
+      "minutes": 0,
+      "cad": 19.99,
+      "name": "BridgeCoach Plus · monthly"
+    },
+    {
+      "id": "plan_pro",
+      "kind": "plan",
+      "minutes": 0,
+      "cad": 39.99,
+      "name": "BridgeCoach Pro · monthly"
+    },
+    {
+      "id": "pass_3m",
+      "kind": "plan",
+      "minutes": 0,
+      "cad": 34.99,
+      "name": "3-Month Job Search Pass"
+    },
+    {
+      "id": "design_1",
+      "kind": "templates",
+      "minutes": 0,
+      "cad": 2.99,
+      "name": "1 premium résumé design"
+    },
+    {
+      "id": "design_2",
+      "kind": "templates",
+      "minutes": 0,
+      "cad": 3.99,
+      "name": "2 premium résumé designs"
+    },
+    {
+      "id": "design_3",
+      "kind": "templates",
+      "minutes": 0,
+      "cad": 4.99,
+      "name": "3 premium résumé designs"
+    },
+    {
+      "id": "design_5",
+      "kind": "templates",
+      "minutes": 0,
+      "cad": 7.99,
+      "name": "5 premium résumé designs"
+    },
+    {
+      "id": "templates_pack",
+      "kind": "templates",
+      "minutes": 0,
+      "cad": 12.99,
+      "name": "All résumé designs · one-time unlock"
+    },
+    {
+      "id": "sim_20",
+      "kind": "simulator",
+      "minutes": 20,
+      "cad": 2.99,
+      "name": "Interview Simulator · 20 min"
+    },
+    {
+      "id": "sim_30",
+      "kind": "simulator",
+      "minutes": 30,
+      "cad": 3.99,
+      "name": "Interview Simulator · 30 min"
+    },
+    {
+      "id": "sim_60",
+      "kind": "simulator",
+      "minutes": 60,
+      "cad": 6.99,
+      "name": "Interview Simulator · 60 min"
+    },
+    {
+      "id": "sim_pass",
+      "kind": "simulator",
+      "minutes": 0,
+      "cad": 9.99,
+      "name": "Simulator Pass · 30 days, all lengths"
+    },
+    {
+      "id": "voice_10",
+      "kind": "voice",
+      "minutes": 10,
+      "cad": 4.99,
+      "name": "Live Recruiter Call · 10 min"
+    },
+    {
+      "id": "voice_20",
+      "kind": "voice",
+      "minutes": 20,
+      "cad": 7.99,
+      "name": "Live Recruiter Call · 20 min"
+    },
+    {
+      "id": "voice_30",
+      "kind": "voice",
+      "minutes": 30,
+      "cad": 9.99,
+      "name": "Live Recruiter Call · 30 min"
+    },
+    {
+      "id": "voice_60",
+      "kind": "voice",
+      "minutes": 60,
+      "cad": 17.99,
+      "name": "Live Recruiter Call · 60 min"
+    },
+    {
+      "id": "video_10",
+      "kind": "video",
+      "minutes": 10,
+      "cad": 9.99,
+      "name": "Video Interview Studio · 10 min"
+    },
+    {
+      "id": "video_20",
+      "kind": "video",
+      "minutes": 20,
+      "cad": 17.99,
+      "name": "Video Interview Studio · 20 min"
+    },
+    {
+      "id": "video_30",
+      "kind": "video",
+      "minutes": 30,
+      "cad": 24.99,
+      "name": "Video Interview Studio · 30 min"
+    }
+  ]
+}
