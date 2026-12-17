@@ -14,9 +14,9 @@
 
 | | |
 |---|---|
-| Build period | 26 Nov – 16 Dec 2026: 355 commits in 21 days |
-| Code | 30,871 lines of TypeScript and SQL |
-| Tests | 373 automated tests; 363 pass in the latest full run |
+| Build period | 26 Nov – 16 Dec 2026: 356 commits in 21 days |
+| Code | 30,895 lines of TypeScript and SQL |
+| Tests | 368 automated tests, all passing, plus 5 security checks that run against the live database |
 | Pages | 48 pages, 10 of them for signed-in users |
 | Languages | 2,018 English / French interface strings, plus explanations in 80+ languages |
 | Business model | Free core coaching; 19 products in Canadian dollars, from CA$2.99 sessions to a CA$39.99/month Pro plan |
@@ -98,7 +98,7 @@ How the browser, server functions, AI, data, documents and payments fit together
 ![Architecture](docs/dashboards/P4_architecture.png)
 
 ### 5 · Build velocity and codebase
-Commits per day, cumulative commits, lines of code by area, and test status.
+Commits per day, cumulative commits, lines of code by area, and test results.
 
 ![Build and codebase](docs/dashboards/P5_build_and_codebase.png)
 
@@ -125,7 +125,7 @@ python tools/build_dashboards.py
 `data/project_stats.json` holds the statistics. To refresh it from a local copy of the private repository:
 
 ```bash
-python tools/extract_stats.py PATH_TO_PRIVATE_REPO --tests 373 --passed 363
+python tools/extract_stats.py PATH_TO_PRIVATE_REPO --tests 373 --passed 368
 ```
 
 The extractor copies counts only: commit dates, lines per folder, test and page counts, bilingual strings and the public price list. It never copies source code, commit messages, secrets or user data.
@@ -139,7 +139,6 @@ The extractor copies counts only: commit dates, lines per folder, test and page 
 ## Limits
 
 - **Build statistics only.** These measure the size and pace of the build, not outcomes for applicants. No usage or hiring results are claimed.
-- **Five failing tests.** 5 of 373 tests fail in the latest run, in two interface test files with known test-setup issues.
 - **The fit-score chart is illustrative.** It uses a made-up example, not a real applicant.
 - **Screenshots** are of public pages on 16 December 2026. The product changes often.
 

@@ -63,7 +63,7 @@ def p1_overview():
     t = S["test_run"]
     tiles = [(f"{S['commits']}", f"commits in {days} days of build"),
              (f"{lines:,}", "lines of TypeScript and SQL"),
-             (f"{t['total']}", f"automated tests ({t['passed']} passing)"),
+             (f"{t['passed']}", f"automated tests, all passing\n(+{t['total'] - t['passed']} live-database checks)"),
              (f"{S['pages']['total']}", f"pages ({S['pages']['signed_in']} for signed-in users)"),
              (f"{S['bilingual_strings']:,}", "English / French interface strings"),
              (f"{len(S['prices'])}", "products in the CAD price list")]
@@ -147,7 +147,7 @@ def p4_architecture():
                  ((0.42, 0.598), (0.2, 0.502)), ((0.58, 0.598), (0.8, 0.502))]:
         arrow(fig, a, b)
     box(fig, 0.035, 0.08, 0.93, 0.15, "Engineering practice",
-        f"{S['test_run']['total']} automated tests (Vitest and Testing Library) · strict TypeScript checks on every change · {S['migrations']} versioned database migrations · secrets only in the host's\nsecret store · personal data kept to what coaching needs · accessible labels, keyboard focus and reduced-motion support.", fill=MINT, edge=MINT)
+        f"{S['test_run']['passed']} automated tests, all passing (Vitest and Testing Library) · strict TypeScript checks on every change · {S['migrations']} versioned database migrations · secrets only in the host's\nsecret store · personal data kept to what coaching needs · accessible labels, keyboard focus and reduced-motion support.", fill=MINT, edge=MINT)
     return fig
 
 
@@ -181,7 +181,7 @@ def p5_build():
     ax3.set_facecolor(BG)
     t = S["test_run"]
     box(fig, 0.65, 0.12, 0.315, 0.22, "Quality",
-        f"{t['total']} automated tests; {t['passed']} pass in the latest\nfull run, and the rest are known test-setup\nissues in two interface test files.\nType checks run before every commit.", fill=MINT, edge=MINT)
+        f"All {t['passed']} automated tests pass in the latest\nfull run. {t['total'] - t['passed']} more security checks run only\nagainst the live database. Strict type\nchecks run before every commit.", fill=MINT, edge=MINT)
     return fig
 
 
