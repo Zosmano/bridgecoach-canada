@@ -36,14 +36,14 @@ I built it with an AI-assisted workflow: Lovable for hosting and scaffolding, an
 ## The applicant journey
 
 ```mermaid
-flowchart LR
+flowchart TB
+  T[Free tools<br/>take-home pay, salary check, licensing] -.-> A
   A[1 · Your details<br/>résumé + target posting] --> B[2 · Bridge report<br/>fit score, keywords, bullets]
+  J[Job board<br/>daily Canadian postings] --> B
   B --> C[3 · Résumé<br/>Canadian résumé + cover letter]
   C --> D[4 · Interview<br/>AI recruiter: text, voice, video]
   D --> E[5 · Answer bank]
   E --> F[6 · Interview Day sheet]
-  J[Job board<br/>daily Canadian postings] --> B
-  T[Free tools<br/>take-home pay, salary check, licensing] -.-> A
 ```
 
 ## Design principles
